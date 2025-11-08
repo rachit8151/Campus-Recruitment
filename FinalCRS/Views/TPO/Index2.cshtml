@@ -1,0 +1,103 @@
+﻿@* @model List<Student> *@
+
+@* <h2>TPO: Placement Requests</h2> *@
+
+@* <!-- Button to send placement requests to all students --> *@
+@* <button id="sendRequest">Send Placement Request to All Students</button> *@
+
+@* <!-- Table displaying current student request statuses --> *@
+@* <table border="1"> *@
+@*     <tr> *@
+@*         <th>Student Email</th> *@
+@*         <th>Request Status</th> *@
+@*         <th>Response</th> *@
+@*     </tr> *@
+@*     @foreach (var student in Model) *@
+@*     { *@
+@*         <tr> *@
+@*             <td>@student.PersonalEmail</td> *@
+@*             <td>@(student.HasReceivedRequest ? "Request Sent" : "Pending")</td> *@
+@*             <td>@(student.IsInterested.HasValue ? (student.IsInterested.Value ? "Yes" : "No") : "No Response")</td> *@
+@*         </tr> *@
+@*     } *@
+@* </table> *@
+
+@* <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> *@
+@* <script> *@
+@*     $(document).ready(function() { *@
+@*         // Handle sending placement requests *@
+@*         $("#sendRequest").click(function() { *@
+@*             $.ajax({ *@
+@*                 url: '@Url.Action("SendPlacementRequest", "Placement")', *@
+@*                 type: 'POST', *@
+@*                 success: function(response) { *@
+@*                     alert(response.message); *@
+@*                     location.reload(); // Refresh page to reflect updated statuses *@
+@*                 } *@
+@*             }); *@
+@*         }); *@
+@*     }); *@
+@* </script> *@
+@model List<Student>
+
+<h2>TPO: Placement Requests & Resumes</h2>
+
+<!-- Button to send placement requests -->
+<button id="sendRequest">Send Placement Request to All Students</button>
+
+<!-- Button to download interested students CSV -->
+<button id="downloadCsv">Download CSV of Interested Students</button>
+
+<!-- Table showing placement responses -->
+<table border="1">
+    <tr>
+        <th>Id</th>
+        <th>Student Email</th>
+        <th>Request Status</th>
+        <th>Response</th>
+        <th>Resume</th>
+    </tr>
+    @foreach (var student in Model)
+    {
+        <tr>
+            <td>@student.StudentId</td>
+            <td>@student.PersonalEmail</td>
+            <td>@student.HasReceivedRequest ? "Request Sent" : "Pending"</td>
+            <td>
+                @(student.IsInterested.HasValue ? (student.IsInterested.Value ? "Yes" : "No") : "No Response")
+            </td>
+            <td>
+                @if (!string.IsNullOrEmpty(student.ResumePath))
+                {
+                    <a href="@student.ResumePath" target="_blank">View Resume</a>
+                }
+                else
+                {
+                    <span>Not Uploaded</span>
+                }
+            </td>
+        </tr>
+    }
+
+</table>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function() {
+        $("#sendRequest").click(function() {
+            $.ajax({
+                url: '@Url.Action("SendPlacementRequest", "TPO")',
+                type: 'POST',
+                success: function(response) {
+                    alert(response.message);
+                    location.reload();
+                }
+            });
+        });
+
+        // Download CSV when button is clicked
+        $("#downloadCsv").click(function() {
+            window.location.href = '@Url.Action("DownloadInterestedStudentsCsv", "TPO")';
+        });
+    });
+</script>

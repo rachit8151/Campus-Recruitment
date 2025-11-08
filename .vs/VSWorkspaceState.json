@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\FinalCRS",
+    "\\FinalCRS\\Controllers",
+    "\\FinalCRS\\Models",
+    "\\FinalCRS\\Views",
+    "\\FinalCRS\\Views\\TPO"
+  ],
+  "SelectedNode": "\\FinalCRS\\Views\\TPO\\Index.cshtml",
+  "PreviewInSolutionExplorer": false
+}

@@ -1,0 +1,26 @@
+﻿@{
+    ViewData["Title"] = "HR Dashboard";
+}
+welcome HR
+
+<a asp-controller="HR" asp-action="Profile" class="btn btn-info btn-lg">
+    My Profile
+</a>
+<a asp-controller="Company" asp-action="Index" class="btn btn-info btn-lg">
+    Details
+</a>
+<div class="col-md-4 mb-3">
+    <a asp-controller="Company" asp-action="ViewFormLinks" class="btn btn-primary btn-block w-100">
+        View Form List
+    </a>
+</div>
+<div class="col-md-4 mb-3">
+    <a asp-controller="Company" asp-action="CompanyHrDashboard" class="btn btn-primary btn-block w-100">
+        CompanyHrDashboard
+    </a>
+</div>
+<div class="col-md-4 mb-3">
+    <a asp-controller="HR" asp-action="Index1" class="btn btn-primary btn-block w-100">
+       EventDetail
+    </a>
+</div>

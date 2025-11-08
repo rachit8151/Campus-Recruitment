@@ -1,0 +1,1242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.Users.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\bsf1cbun..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\index1.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\eventlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\eventlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\createround.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\createround.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\sendemailrequest\\sendemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\sendemailrequest\\sendemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\sendemailrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\sendemailrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\crscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\crscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\sendemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\sendemailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\requeststudentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\requeststudentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\sendemailtohrviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\sendemailtohrviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\hyy2emkm..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\student\\dashboardevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\student\\dashboardevent.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\student\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\tpocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\tpocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426035126_Addhdjk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalCRS\\Migrations\\20250426035126_Addhdjk.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.CompanyDetails.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\companydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\companydetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\hrcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\roundsummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\roundsummary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\studentreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\studentreport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\roundcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\roundcomplete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\generatereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\generatereport.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\w4he10k2..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\viewresponses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\viewresponses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\sendtostudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\sendtostudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\sendeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\sendeventviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\sendemailrequest\\sendemailtohr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\sendemailrequest\\sendemailtohr.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\studentroundselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\studentroundselection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\index2.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.logins.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.Admins.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\migrations\\20250426002946_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\migrations\\20250426002946_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002716_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalCRS\\Migrations\\20250426002716_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002415_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalCRS\\Migrations\\20250426002415_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\company\\viewformlinks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\company\\viewformlinks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\student\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\student\\changepassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\company\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\company\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\hr\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\hr\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\controllers\\companycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\round.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\round.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\placementround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\placementround.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\placementevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\placementevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\company\\companyhrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\company\\companyhrdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\selectcompany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\selectcompany.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\googleformresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\googleformresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\companyfileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\companyfileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\acceptedstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\acceptedstudents.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\addformlink.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\addformlink.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\sendplacementrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\sendplacementrequest.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\views\\tpo\\rejectstudentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\views\\tpo\\rejectstudentlist.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\recruitmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\recruitmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\futuredateattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\eventassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\eventassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\CompanyEventsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\PlacementEventViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Models\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|c:\\users\\varun\\source\\repos\\finalcrs\\finalcrs\\finalcrs\\models\\tpo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F81237D-A67C-4CF6-852C-63FCB71374EB}|FinalCRS\\FinalCRS.csproj|solutionrelative:finalcrs\\models\\tpo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\hyy2emkm..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\hyy2emkm..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\bsf1cbun..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\varun\\AppData\\Local\\Temp\\bsf1cbun..sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dbo.Users [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.Users.sql",
+              "ToolTip": "dbo.Users [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T05:50:14.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SQLQuery2.sql ",
+              "DocumentMoniker": "C:\\Users\\varun\\AppData\\Local\\Temp\\bsf1cbun..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\bsf1cbun..sql",
+              "ToolTip": "SQLQuery2.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T05:47:29.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SendEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\SendEmailrequest\\SendEmail.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\SendEmailrequest\\SendEmail.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\SendEmailrequest\\SendEmail.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\SendEmailrequest\\SendEmail.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-26T01:36:54.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index1.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Index1.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\Index1.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Index1.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\Index1.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:28:19.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\Index.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Index.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:31:51.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateRound.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\CreateRound.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\CreateRound.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\CreateRound.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\CreateRound.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:28:38.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventList.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\EventList.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\EventList.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\EventList.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\EventList.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAF8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:22:02.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CRSContext.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CRSContext.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\CRSContext.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CRSContext.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\CRSContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwDsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:24:57.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAlwM8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T04:06:32.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SendEmailrequestController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEmailrequestController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\SendEmailrequestController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEmailrequestController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\SendEmailrequestController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAgwBcAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T01:23:12.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SendEmailViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEmailViewModel.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\SendEmailViewModel.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEmailViewModel.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\SendEmailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T01:30:24.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RequestStudentController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\RequestStudentController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\RequestStudentController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\RequestStudentController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\RequestStudentController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T20:24:43.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SendEmailToHRViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\SendEmailToHRViewModel.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\SendEmailToHRViewModel.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\SendEmailToHRViewModel.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\SendEmailToHRViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T01:27:35.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\varun\\AppData\\Local\\Temp\\hyy2emkm..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\hyy2emkm..sql",
+              "ToolTip": "SQLQuery1.sql *",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T04:30:08.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAIAwwGIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T04:08:27.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Dashboardevent.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Dashboardevent.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Student\\Dashboardevent.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Dashboardevent.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Student\\Dashboardevent.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:57:52.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T20:59:35.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Student\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\Dashboard.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Student\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T20:59:43.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TPOController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\TPOController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\TPOController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\TPOController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\TPOController.cs",
+              "ViewState": "AgIAABYBAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T03:47:34.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "RoundSummary.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\RoundSummary.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\RoundSummary.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\RoundSummary.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\RoundSummary.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:42:57.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAOIAAAAAAAAAAAAwwDwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T20:57:08.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20250426035126_Addhdjk.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426035126_Addhdjk.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426035126_Addhdjk.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426035126_Addhdjk.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426035126_Addhdjk.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T03:51:26.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dbo.CompanyDetails.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.CompanyDetails.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.CompanyDetails.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T03:52:53.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "HRController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\HRController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\HRController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\HRController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\HRController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAArwHAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:09:19.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CompanyDetail.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CompanyDetail.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\CompanyDetail.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CompanyDetail.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\CompanyDetail.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAmwC4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:12:29.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StudentReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\StudentReport.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\StudentReport.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\StudentReport.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\StudentReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:43:01.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RoundComplete.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\RoundComplete.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\RoundComplete.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\RoundComplete.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\RoundComplete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:42:52.268Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "GenerateReport.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\GenerateReport.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\GenerateReport.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\GenerateReport.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\GenerateReport.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:42:04.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\StudentViewModel.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\StudentViewModel.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\StudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T01:24:08.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Create.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\Create.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Create.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\Create.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:50:08.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "w4he10k2..sql",
+              "DocumentMoniker": "C:\\Users\\varun\\AppData\\Local\\Temp\\w4he10k2..sql",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\Temp\\w4he10k2..sql",
+              "ToolTip": "C:\\Users\\varun\\AppData\\Local\\Temp\\w4he10k2..sql",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\Temp\\w4he10k2..sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T03:31:01.866Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\List.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\List.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\List.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\List.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEwAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:48:21.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\Index.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Index.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\Index.cshtml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAEYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T20:08:37.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ViewResponses.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\ViewResponses.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\ViewResponses.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\ViewResponses.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\ViewResponses.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-26T02:03:34.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SendToStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SendToStudents.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\SendToStudents.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SendToStudents.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\SendToStudents.cshtml",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAACQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:46:18.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SendEventViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEventViewModel.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\SendEventViewModel.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\SendEventViewModel.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\SendEventViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T22:44:22.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:59:24.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "SendEmailToHR.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\SendEmailrequest\\SendEmailToHR.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\SendEmailrequest\\SendEmailToHR.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\SendEmailrequest\\SendEmailToHR.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\SendEmailrequest\\SendEmailToHR.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwBUAAACHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-26T01:37:08.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "StudentRoundSelection.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\StudentRoundSelection.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\StudentRoundSelection.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\StudentRoundSelection.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\StudentRoundSelection.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:18:36.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "20250426002946_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002946_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426002946_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002946_InitialCreate.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426002946_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:29:46.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Index2.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Index2.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\Index2.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\Index2.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\Index2.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAqwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:00:52.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "dbo.Admins.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.Admins.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.Admins.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T00:45:42.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "dbo.logins.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.logins.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/FCRS/True/SqlTable/dbo.logins.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-26T00:45:53.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "20250426002716_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002716_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426002716_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002716_InitialCreate.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426002716_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:27:17.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "20250426002415_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002415_InitialCreate.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426002415_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002415_InitialCreate.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426002415_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:24:15.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "20250426002159_InitialCreate1.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426002159_InitialCreate1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:21:59.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Student.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\Student.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwAoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:05:14.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20250426001837_InitialCreate1.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs",
+              "RelativeToolTip": "FinalCRS\\Migrations\\20250426001837_InitialCreate1.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:18:38.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ViewFormLinks.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\ViewFormLinks.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Company\\ViewFormLinks.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\ViewFormLinks.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Company\\ViewFormLinks.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAawCIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:00:25.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ChangePassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\ChangePassword.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Student\\ChangePassword.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Student\\ChangePassword.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Student\\ChangePassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-26T00:12:48.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Program.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Program.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Program.cs",
+              "RelativeToolTip": "FinalCRS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-26T00:11:44.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\Index.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Company\\Index.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\Index.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Company\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:56:00.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Profile.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\HR\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\HR\\Profile.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\HR\\Profile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T23:42:49.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Login.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:54:08.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "CompanyController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\CompanyController.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Controllers\\CompanyController.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Controllers\\CompanyController.cs",
+              "RelativeToolTip": "FinalCRS\\Controllers\\CompanyController.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAkwE4AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:31:14.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Event.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\Event.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Event.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\Event.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADgvxUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:28:12.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Round.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Round.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\Round.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Round.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\Round.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:19:05.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "PlacementRound.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\PlacementRound.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\PlacementRound.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\PlacementRound.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\PlacementRound.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAIA6wAsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:17:03.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "PlacementEvent.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\PlacementEvent.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\PlacementEvent.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\PlacementEvent.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\PlacementEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T23:16:39.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "CompanyHrDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\CompanyHrDashboard.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\Company\\CompanyHrDashboard.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\Company\\CompanyHrDashboard.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\Company\\CompanyHrDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:45:16.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "SelectCompany.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SelectCompany.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\SelectCompany.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SelectCompany.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\SelectCompany.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwA0AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T22:47:28.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "GoogleFormResponse.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\GoogleFormResponse.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\GoogleFormResponse.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\GoogleFormResponse.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\GoogleFormResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T22:09:17.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "CompanyFileUpload.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CompanyFileUpload.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\CompanyFileUpload.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\CompanyFileUpload.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\CompanyFileUpload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:50:07.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AcceptedStudents.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\AcceptedStudents.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\AcceptedStudents.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\AcceptedStudents.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\AcceptedStudents.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:38:43.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AddFormLink.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\AddFormLink.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\AddFormLink.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\AddFormLink.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\AddFormLink.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:33:38.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "SendPlacementRequest.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SendPlacementRequest.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\SendPlacementRequest.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\SendPlacementRequest.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\SendPlacementRequest.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:01:09.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "RejectStudentList.cshtml",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\RejectStudentList.cshtml",
+              "RelativeDocumentMoniker": "FinalCRS\\Views\\TPO\\RejectStudentList.cshtml",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Views\\TPO\\RejectStudentList.cshtml",
+              "RelativeToolTip": "FinalCRS\\Views\\TPO\\RejectStudentList.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-25T21:38:59.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "RecruitmentForm.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\RecruitmentForm.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\RecruitmentForm.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\RecruitmentForm.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\RecruitmentForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:25:37.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "FutureDateAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\FutureDateAttribute.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\FutureDateAttribute.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\FutureDateAttribute.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\FutureDateAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:28:58.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "EventAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\EventAssignment.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\EventAssignment.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\EventAssignment.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\EventAssignment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:27:15.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "PlacementEventViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\PlacementEventViewModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\PlacementEventViewModel.cs",
+              "ToolTip": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\PlacementEventViewModel.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\PlacementEventViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:18:39.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "CompanyEventsController.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\CompanyEventsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\CompanyEventsController.cs",
+              "ToolTip": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\CompanyEventsController.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Controllers\\CompanyEventsController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAIBJwBsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:16:03.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\varun\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Models\\Student.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\projectlastfinal\\projectlastfinal\\projectlastfinal\\projectlastfinal\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T21:04:57.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\Admin.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T20:57:05.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalCRS\\appsettings.json",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\appsettings.json",
+              "RelativeToolTip": "FinalCRS\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-25T20:20:39.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "TPO.cs",
+              "DocumentMoniker": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\TPO.cs",
+              "RelativeDocumentMoniker": "FinalCRS\\Models\\TPO.cs",
+              "ToolTip": "C:\\Users\\varun\\source\\repos\\FinalCRS\\FinalCRS\\FinalCRS\\Models\\TPO.cs",
+              "RelativeToolTip": "FinalCRS\\Models\\TPO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T20:08:28.686Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

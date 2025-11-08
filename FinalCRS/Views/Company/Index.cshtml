@@ -1,0 +1,51 @@
+﻿@model IEnumerable<FinalCRS.Models.CompanyDetail>
+
+@{
+    ViewData["Title"] = "Company Details List";
+}
+
+<h2>Company Details List</h2>
+
+@* <p> *@
+@*     <a href="@Url.Action("Create", "CompanyDetails")" class="btn btn-primary">Create New Company</a> *@
+@* </p> *@
+
+<div class="col-md-4 mb-3">
+    <a asp-controller="Company" asp-action="ViewFormLinks" class="btn btn-primary btn-block w-100">
+        View Form List
+    </a>
+</div>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>CompanyId</th>
+            <th>Company Name</th>
+            <th>Contact Person</th>
+            <th>Email Address</th>
+            <th>Industry</th>
+            <th>Vacancies</th>
+            <th>Annual Package</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var company in Model)
+        {
+            <tr>
+                <td>@company.CompanyId</td>
+                <td>@company.Name</td>
+                <td>@company.ContactPerson</td>
+                <td>@company.EmailAddress</td>
+                <td>@company.Industry</td>
+                <td>@company.Vacancies</td>
+                <td>@company.AnnualPackage</td>
+                <td>
+                    <a href="@Url.Action("Edit", "CompanyDetails", new { id = company.CompanyId })" class="btn btn-warning">Edit</a> |
+                    <a href="@Url.Action("Details", "CompanyDetails", new { id = company.CompanyId })" class="btn btn-info">Details</a> |
+                    <a href="@Url.Action("Delete", "CompanyDetails", new { id = company.CompanyId })" class="btn btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

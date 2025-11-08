@@ -1,0 +1,217 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = FinalCRS
+build_property.RootNamespace = FinalCRS
+build_property.ProjectDir = C:\Users\varun\source\repos\FinalCRS\FinalCRS\FinalCRS\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\varun\source\repos\FinalCRS\FinalCRS\FinalCRS
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Admin/BulkInsert.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cQnVsa0luc2VydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Admin/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Admin/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cUHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Admin/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWRtaW5cUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Company/CompanyHrDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxDb21wYW55SHJEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Company/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Company/ViewFormLinks.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ29tcGFueVxWaWV3Rm9ybUxpbmtzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/ForgetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxGb3JnZXRQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Home/VerifyOtp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxWZXJpZnlPdHAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/CreateRound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcQ3JlYXRlUm91bmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/EventList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcRXZlbnRMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/GenerateReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcR2VuZXJhdGVSZXBvcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/Index1.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcSW5kZXgxLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcUHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/RoundComplete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcUm91bmRDb21wbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/RoundSummary.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcUm91bmRTdW1tYXJ5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/HR/StudentReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSFJcU3R1ZGVudFJlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/SendEmailrequest/SendEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VuZEVtYWlscmVxdWVzdFxTZW5kRW1haWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/SendEmailrequest/SendEmailToHR.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2VuZEVtYWlscmVxdWVzdFxTZW5kRW1haWxUb0hSLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Student/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Student/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Student/Dashboardevent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxEYXNoYm9hcmRldmVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Student/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Student/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3R1ZGVudFxQcm9maWxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/AcceptedStudents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXEFjY2VwdGVkU3R1ZGVudHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/AddFormLink.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXEFkZEZvcm1MaW5rLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/Index2.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXEluZGV4Mi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/List.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXExpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFByb2ZpbGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/RejectStudentList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFJlamVjdFN0dWRlbnRMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/SelectCompany.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFNlbGVjdENvbXBhbnkuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/SendPlacementRequest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFNlbmRQbGFjZW1lbnRSZXF1ZXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/SendToStudents.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFNlbmRUb1N0dWRlbnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/TPO/ViewResponses.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVFBPXFZpZXdSZXNwb25zZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/varun/source/repos/FinalCRS/FinalCRS/FinalCRS/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-ibo41ukamj

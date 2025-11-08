@@ -1,0 +1,71 @@
+﻿@model FinalCRS.Models.Student
+
+<h2>Welcome, @Model.Name</h2>
+
+@if (Model.HasReceivedRequest.HasValue && Model.HasReceivedRequest.Value)
+{
+    <p>You have received a request!</p>
+}
+
+    @if (Model.IsInterested.HasValue)
+    {
+        <p>Your response: <strong>@(Model.IsInterested.Value ? "Yes" : "No")</strong></p>
+    }
+    else
+    {
+        <button id="yesBtn" onclick="updateResponse(true)">Yes</button>
+        <button id="noBtn" onclick="updateResponse(false)">No</button>
+    }
+
+    @if (Model.IsInterested == true && !string.IsNullOrEmpty(Model.ResumePath))
+    {
+        <h3>Your Uploaded Resume:</h3>
+        <p><a href="@Model.ResumePath" target="_blank">View Resume</a></p>
+
+
+        <h3>Upload Your Resume:</h3>
+        <form id="resumeForm" enctype="multipart/form-data">
+            <input type="file" id="resumeFile" name="resume" required />
+            <button type="button" onclick="uploadResume()">Upload</button>
+        </form>
+    }
+
+    <script>
+        function updateResponse(response) {
+            $.post("/RequestStudent/UpdateStudentResponse",
+                { studentId: @Model.StudentId, response: response },
+                function(data) {
+                    if (data.success) {
+                        location.reload(); // Refresh the page to update the response
+                    } else {
+                        alert(data.message);
+                    }
+                });
+        }
+
+        function uploadResume() {
+            var fileInput = document.getElementById("resumeFile").files[0];
+            var formData = new FormData();
+            formData.append("resume", fileInput);
+            formData.append("studentId", @Model.StudentId);
+
+            $.ajax({
+                url: "/RequestStudent/UploadResume",
+                type: "POST",
+                data: formData,
+                processData: false,
+                contentType: false,
+                success: function(response) {
+                    alert(response.message);
+                    if (response.success) {
+                        location.reload();
+                    }
+                }
+            });
+        }
+    </script>
+}
+else
+{
+    <p>No placement request received yet.</p>
+}

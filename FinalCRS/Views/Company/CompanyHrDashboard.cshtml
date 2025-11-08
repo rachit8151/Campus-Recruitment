@@ -1,0 +1,54 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model List<CompanyFileUpload>
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Company HR Dashboard - Uploaded CSV Files</h2>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (Model != null && Model.Any())
+    {
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <table class="table table-bordered table-striped table-hover">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>File Name</th>
+                            <th>Uploaded On</th>
+                            <th class="text-center">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var file in Model)
+                        {
+                            <tr>
+                                <td>@file.FileName</td>
+                                <td>@file.UploadedOn.ToString("dd MMM yyyy")</td>
+                                <td class="text-center">
+                                    <a class="btn btn-primary btn-sm"
+                                       href="@Url.Action("DownloadCompanyCsv", "Company", new { fileId = file.Id })">
+                                        <i class="bi bi-download"></i> Download CSV
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+    else
+    {
+        <p class="text-center text-muted">No CSV files available.</p>
+    }
+</div>

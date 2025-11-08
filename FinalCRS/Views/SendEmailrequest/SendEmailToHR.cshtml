@@ -1,0 +1,47 @@
+﻿@model FinalCRS.Models.SendEmailToHRViewModel
+
+@{
+    ViewData["Title"] = "Send Email to HRs";
+}
+
+<div class="container mt-5">
+    <h3>Send Email to Selected HRs</h3>
+
+    @if (TempData["Message"] != null)
+    {
+        <div class="alert alert-info">@TempData["Message"]</div>
+    }
+
+    <form asp-action="SendEmailToHR" method="post">
+        <div class="row">
+            <div class="col-md-6">
+                <h5>Select HRs</h5>
+                @foreach (var hr in Model.HRs)
+                {
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" name="SelectedHrIds" value="@hr.CompanyId" id="hr_@hr.CompanyId" />
+                        <label class="form-check-label" for="hr_@hr.CompanyId">
+                            @hr.Name (@hr.CompanyName)
+                        </label>
+                    </div>
+                }
+            </div>
+
+            <div class="col-md-6">
+                <div class="mt-3">
+                    <label>Subject</label>
+                    <input asp-for="Subject" class="form-control" />
+                </div>
+
+                <div class="mt-3">
+                    <label>Body</label>
+                    <textarea asp-for="Body" rows="6" class="form-control"></textarea>
+                </div>
+
+                <div class="mt-4">
+                    <button type="submit" class="btn btn-primary">Send Emails</button>
+                </div>
+            </div>
+        </div>
+    </form>
+</div>

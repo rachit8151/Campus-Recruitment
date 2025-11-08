@@ -1,0 +1,48 @@
+﻿@model List<Student>
+@{
+    var companyId = ViewBag.CompanyId;
+    var roundOptions = ViewBag.RoundOptions as List<string>;
+    var error = TempData["Error"] as string;
+}
+
+<h2>Create Round</h2>
+
+@if (!string.IsNullOrEmpty(error))
+{
+    <div class="alert alert-danger">@error</div>
+}
+
+<form asp-action="SubmitRound" method="post">
+    <input type="hidden" name="companyId" value="@companyId" />
+
+    <label>Select Round:</label>
+    <select name="roundName" class="form-control mb-3" required>
+        <option value="">-- Select Round --</option>
+        @foreach (var option in roundOptions)
+        {
+            <option value="@option">@option</option>
+        }
+    </select>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Select</th>
+                <th>Name</th>
+                <th>Marks</th>
+            </tr>
+        </thead>
+        <tbody>
+            @for (int i = 0; i < Model.Count; i++)
+            {
+                <tr>
+                    <td><input type="checkbox" name="studentIds" value="@Model[i].StudentId" checked /></td>
+                    <td>@Model[i].Name</td>
+                    <td><input type="number" name="marks" class="form-control" required /></td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <button type="submit" class="btn btn-primary">Submit Round</button>
+</form>

@@ -1,0 +1,95 @@
+﻿@model IEnumerable<FinalCRS.Models.GoogleFormResponse>
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Google Form Responses</title>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f4f4f4;
+        }
+    </style>
+</head>
+<body>
+    <h1>Google Form Responses</h1>
+
+    @if (TempData["Message"] != null)
+    {
+        <p style="color: green;">@TempData["Message"]</p>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <p style="color: red;">@TempData["Error"]</p>
+    }
+    @if (ViewBag.Message != null)
+    {
+        <p>@ViewBag.Message</p>
+    }
+    else if (Model != null && Model.Any())
+    {
+        <table>
+            <thead>
+                <tr>
+                    <td><button id="downloadCsvBtn" class="btn btn-primary">Download Responses as CSV</button></td>
+                    <th>Timestamp</th>
+                    <th>Email Address</th>
+                    <th>Company Name</th>
+                    <th>Contact Person</th>
+                    <th>Contact Email</th>
+                    <th>Phone Number</th>
+                    <th>Address</th>
+                    <th>Job Titles</th>
+                    <th>Required Skills</th>
+                    <th>Positions</th>
+                    <th>Qualification</th>
+                    <th>Experience</th>
+                    <th>Vacancies</th>
+                    <th>Additional Info</th>
+
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var response in Model)
+                {
+                    <tr>
+                        <td>@response.Timestamp.ToString("dd-MM-yyyy HH:mm:ss")</td>
+                        <td>@response.EmailAddress</td>
+                        <td>@response.CompanyName</td>
+                        <td>@response.CompanyPersonName</td>
+                        <td>@response.CompanyEmailAddress</td>
+                        <td>@response.ContactPhoneNumber</td>
+                        <td>@response.CompanyAddress</td>
+                        <td>@response.SpecificJobTitlesorDescriptions</td>
+                        <td>@response.RequiredSkills</td>
+                        <td>@response.PositionsRequired</td>
+                        <td>@response.EducationalQualification</td>
+                        <td>@response.ExperienceLevel</td>
+                        <td>@response.NumberOfVacancies</td>
+                        <td>@response.AdditionalInformation</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+    else
+    {
+        <p>No responses found.</p>
+    }
+    <script>
+        document.getElementById("downloadCsvBtn").addEventListener("click", function() {
+            window.location.href = "/TPO/DownloadCsv";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+﻿@model List<FinalCRS.Models.Event>
+
+@{
+    ViewData["Title"] = "Upcoming Events";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">@ViewData["Title"]</h2>
+
+    <!-- Success, Error, and Info Messages -->
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show" role="alert">
+            @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @if (TempData["InfoMessage"] != null)
+    {
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            @TempData["InfoMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    <!-- Events Table -->
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <table class="table table-bordered table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Company Name</th>
+                        <th>Company Requirement</th>
+                        <th>Created On</th>
+                        <th class="text-center">Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @if (Model != null && Model.Any())
+                    {
+                        @foreach (var eventItem in Model)
+                        {
+                            <tr>
+                                <td>@eventItem.CompanyName</td>
+                                <td>@eventItem.CompanyRequirement</td>
+                                <td>@eventItem.CreatedOn.ToString("dd MMM yyyy")</td>
+                                <td class="text-center">
+                                
+                                    <a href="@Url.Action("SelectCompany", "TPO", new { eventId = eventItem.EventId })" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-send"></i> Send Accepted Student List to HR
+                                    </a>
+                               
+
+                                    <a href="@Url.Action("SendToStudents", "TPO", new { id = eventItem.EventId })" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-send"></i> Send
+                                    </a>
+                                    <a href="@Url.Action("AcceptedStudents", "TPO", new { eventId = eventItem.EventId })" class="btn btn-success btn-sm mt-1">
+                                        <i class="bi bi-check-circle"></i> Accepted Students
+                                    </a>
+                                    <a href="@Url.Action("RejectStudentList", "TPO", new { eventId = eventItem.EventId })" class="btn btn-success btn-sm mt-1">
+                                        <i class="bi bi-check-circle"></i> Rejected Students
+                                    </a>
+                                    <a class="btn btn-outline-primary mb-3"
+                                       href="@Url.Action("DownloadAcceptedStudentsCsv", "TPO", new { eventId = eventItem.EventId })">
+                                        <i class="bi bi-download"></i> Accept Download CSV
+                                    </a>
+                                    <a class="btn btn-outline-primary mb-3"
+                                       href="@Url.Action("DownloadRejectedStudentsCsv", "TPO", new { eventId = eventItem.EventId })">
+                                        <i class="bi bi-download"></i> Reject Download CSV
+                                    </a>
+                                </td>
+
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="4" class="text-center text-muted">No upcoming events available.</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

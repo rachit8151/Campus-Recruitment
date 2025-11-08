@@ -1,0 +1,80 @@
+﻿@model FinalCRS.Models.Event
+
+@{
+    ViewData["Title"] = "Create Event";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-center">@ViewData["Title"]</h2>
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <form asp-action="Create">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger" role="alert"></div>
+
+                        <div class="mb-3">
+                            <label asp-for="Title" class="form-label">Title</label>
+                            <input asp-for="Title" class="form-control" />
+                            <span asp-validation-for="Title" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="CompanyName" class="form-label">Company Name</label>
+                            <input asp-for="CompanyName" class="form-control" />
+                            <span asp-validation-for="CompanyName" class="text-danger"></span>
+                        </div>
+
+                        <div class="mb-3">
+                            <label asp-for="CompanyRequirement" class="form-label">Company Requirement</label>
+                            <input asp-for="CompanyRequirement" class="form-control" />
+                            <span asp-validation-for="CompanyRequirement" class="text-danger"></span>
+                        </div>
+
+                        @{
+                            var minDate = DateTime.Now.ToString("yyyy-MM-ddTHH:mm");
+                        }
+
+                        <div class="mb-3">
+                            <label asp-for="CreatedOn" class="form-label">Created On</label>
+                            <input asp-for="CreatedOn" class="form-control" type="datetime-local" min="@minDate" />
+                            <span asp-validation-for="CreatedOn" class="text-danger"></span>
+                        </div>
+
+
+                        @if (ViewBag.AllStudents != null)
+                        {
+                            foreach (var studentEmail in ViewBag.AllStudents as List<string>)
+                            {
+                                <div class="form-check">
+                                    <input type="checkbox" name="SelectedStudents" value="@studentEmail" />
+                                    <label class="form-check-label" for="s_@studentEmail">@studentEmail</label>
+                                </div>
+                            }
+                        }
+                        else
+                        {
+                            <p class="text-warning">No students found to select.</p>
+                        }
+
+
+
+                        <div class="d-flex justify-content-between">
+                            <a asp-action="List" class="btn btn-secondary" asp-controller="TPO">Back to List</a>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="bi bi-check-circle"></i> Create
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

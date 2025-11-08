@@ -1,0 +1,41 @@
+﻿@* <!DOCTYPE html> *@
+@* <html> *@
+@* <head> *@
+@*     <title>Add Form Link</title> *@
+@* </head> *@
+@* <body> *@
+@*     <h1>Add Recruitment Form Link</h1> *@
+
+@*     @if (TempData["Message"] != null) *@
+@*     { *@
+@*         <p style="color: green;">@TempData["Message"]</p> *@
+@*     } *@
+@*     @if (TempData["Error"] != null) *@
+@*     { *@
+@*         <p style="color: red;">@TempData["Error"]</p> *@
+@*     } *@
+
+@*     @using (Html.BeginForm()) *@
+@*     { *@
+@*         <label for="formLink">Google Form Link:</label> *@
+@*         <input type="text" id="formLink" name="formLink" required /> *@
+@*         <button type="submit">Submit</button> *@
+@*     } *@
+@* </body> *@
+@* </html> *@
+<h1>Add Recruitment Form Link</h1>
+
+<form method="post">
+    <label for="formLink">Form Link:</label>
+    <input type="text" id="formLink" name="formLink" required />
+    <button type="submit">Add Form Link</button>
+</form>
+
+@if (TempData["Message"] != null)
+{
+    <p style="color: green;">@TempData["Message"]</p>
+}
+@if (TempData["Error"] != null)
+{
+    <p style="color: red;">@TempData["Error"]</p>
+}

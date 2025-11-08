@@ -1,0 +1,44 @@
+﻿@model List<CompanyDetail>
+
+<h2>Company List</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Company Name</th>
+            <th>Email</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var c in Model)
+        {
+            <tr>
+                <td>@c.Name</td>
+                <td>@c.Address</td>
+                <td>
+                    <a asp-controller="HR" asp-action="CreateRound" asp-route-companyId="@c.CompanyId" class="btn btn-primary btn-sm">Create Round</a>
+                    <a asp-controller="HR" asp-action="RoundSummary" asp-route-companyId="@c.CompanyId" class="btn btn-info btn-sm">View Summary</a>
+                    @if (c.Students != null && c.Students.Any())
+                    {
+                        @foreach (var student in c.Students)
+                        {
+                            <a asp-controller="HR" asp-action="StudentReport" asp-route-studentId="@student.StudentId" class="btn btn-info btn-sm">
+                                Student Report
+                            </a>
+                            <a asp-controller="HR" asp-action="GenerateStudentPDF" asp-route-studentId="@student.StudentId" class="btn btn-success">
+                                <img src="/images/pdf.png" alt="Download PDF" width="20"> Download Report
+                            </a>
+                        }
+                    }
+                    else
+                    {
+                        <p>No students available.</p>
+                    }
+
+
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

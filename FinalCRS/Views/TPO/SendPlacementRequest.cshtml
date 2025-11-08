@@ -1,0 +1,33 @@
+﻿<h2>TPO: Send Placement Requests</h2>
+
+<button id="sendRequest">Send Placement Request to All Students</button>
+
+<table border="1">
+    <tr>
+        <th>Student Email</th>
+        <th>Request Status</th>
+    </tr>
+    @foreach (var student in Model)
+    {
+        <tr>
+            <td>@student.StudentEmail</td>
+            <td>@(student.HasReceivedRequest ? "Request Sent" : "Pending")</td>
+        </tr>
+    }
+</table>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+    $(document).ready(function() {
+        $("#sendRequest").click(function() {
+            $.ajax({
+                url: '@Url.Action("SendPlacementRequest", "Placement")',
+                type: 'POST',
+                success: function(response) {
+                    alert(response.message);
+                    location.reload(); // Refresh page to reflect changes
+                }
+            });
+        });
+    });
+</script>

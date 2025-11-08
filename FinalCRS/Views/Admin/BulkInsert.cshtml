@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Bulk Insert Students";
+}
+
+<div class="container mt-5">
+    <h2 class="mb-4">@ViewData["Title"]</h2>
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger" role="alert">@TempData["Error"]</div>
+    }
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success" role="alert">@TempData["Success"]</div>
+    }
+    @if (ViewBag.Message != null)
+    {
+        <div class="alert alert-success" role="alert">
+            @ViewBag.Message
+        </div>
+    }
+
+    <form method="post" enctype="multipart/form-data" asp-action="BulkInsert" class="border p-4 rounded shadow-sm bg-light">
+        <div class="mb-3">
+            <label for="file" class="form-label">Upload CSV File:</label>
+            <input type="file" name="file" id="file" class="form-control" accept=".csv" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">
+            <i class="bi bi-upload"></i> Upload & Save
+        </button>
+    </form>
+</div>

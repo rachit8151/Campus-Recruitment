@@ -1,0 +1,23 @@
+﻿@model List<EventAssignment>
+
+<h2>Accepted Students for @Model.FirstOrDefault()?.Event?.Title</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Student Name</th>
+            <th>Email</th>
+            @* <th>Accepted On</th> *@
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var assignment in Model)
+        {
+            <tr>
+                <td>@assignment.Student?.Name</td>
+                <td>@assignment.Student?.PersonalEmail</td>
+                @* <td>@assignment.ResponseDate?.ToString("dd MMM yyyy")</td> *@
+            </tr>
+        }
+    </tbody>
+</table>

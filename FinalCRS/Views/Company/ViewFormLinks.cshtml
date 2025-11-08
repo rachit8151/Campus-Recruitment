@@ -1,0 +1,73 @@
+﻿@* <!DOCTYPE html> *@
+@* <html> *@
+@* <head> *@
+@*     <title>View Recruitment Form Links</title> *@
+@* </head> *@
+@* <body> *@
+@*     <h1>Recruitment Form Links</h1> *@
+
+@*     @if (ViewBag.Message != null) *@
+@*     { *@
+@*         <p>@ViewBag.Message</p> *@
+@*     } *@
+@*     else *@
+@*     { *@
+@*         <table> *@
+@*             <thead> *@
+@*                 <tr> *@
+@*                     <th>Form Link</th> *@
+@*                     <th>Submission Date</th> *@
+@*                 </tr> *@
+@*             </thead> *@
+@*             <tbody> *@
+@*                 @foreach (var form in Model) *@
+@*                 { *@
+@*                     <tr> *@
+@*                         <td><a href="@form.FormLink" target="_blank">@form.FormLink</a></td> *@
+@*                         @* <td>@form.SubmissionDate.ToString("dd-MM-yyyy")</td> *@ 
+@*                     </tr> *@
+@*                 } *@
+@*             </tbody> *@
+@*         </table> *@
+@*     } *@
+@* </body> *@
+@* </html> *@
+@model IEnumerable<FinalCRS.Models.RecruitmentForm>
+
+<h1>Manage Recruitment Forms</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>Form Link</th>
+            <th>Visible to Companies</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var form in Model)
+        {
+            <tr>
+                <td><a href="@form.FormLink" target="_blank">@form.FormLink</a></td>
+                <td>@(form.IsVisibleToCompany ? "Yes" : "No")</td>
+                <td>
+                    <form method="post" action="@Url.Action("ToggleVisibility", "GoogleForm")">
+                        @Html.Hidden("id", form.Id)
+                        <button type="submit">
+                            @(form.IsVisibleToCompany ? "Disable for Companies" : "Enable for Companies")
+                        </button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+@if (TempData["Message"] != null)
+{
+    <p style="color: green;">@TempData["Message"]</p>
+}
+@if (TempData["Error"] != null)
+{
+    <p style="color: red;">@TempData["Error"]</p>
+}

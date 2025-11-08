@@ -1,0 +1,196 @@
+﻿@model FinalCRS.Models.Student
+
+@{
+    ViewData["Title"] = "Student Profile";
+}
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10">
+            <div class="card shadow-lg">
+                <div class="card-header bg-primary text-white text-center">
+                    <h3>Student Profile</h3>
+                </div>
+                <div class="card-body">
+                    <form asp-action="UpdateProfile" method="post" enctype="multipart/form-data">
+                        <div class="row">
+                            <div class="col-md-4 text-center mb-3">
+                                @if (!string.IsNullOrEmpty(Model.PhotoPath))
+                                {
+                                    <img src="~/images/@Model.PhotoPath" class="img-thumbnail" style="width: 150px; height: 150px;" />
+                                }
+                                else
+                                {
+                                    <p>No Photo Uploaded</p>
+                                }
+
+                                <div class="mt-3">
+                                    <label class="form-label">Change Photo</label>
+                                    <input type="file" name="PhotoFile" class="form-control" />
+                                </div>
+                            </div>
+
+                            <div class="col-md-8">
+                                <div class="mb-3">
+                                    <label class="form-label">Email (readonly)</label>
+                                    <input class="form-control" value="@Model.User?.Email" readonly />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Name" class="form-label"></label>
+                                    <input asp-for="Name" class="form-control" />
+                                    <span asp-validation-for="Name" class="text-danger"></span>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="PersonalEmail" class="form-label">Personal Email</label>
+                                    <input asp-for="PersonalEmail" class="form-control" readonly />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Department" class="form-label"></label>
+                                    <input asp-for="Department" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Degree" class="form-label"></label>
+                                    <input asp-for="Degree" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Address" class="form-label"></label>
+                                    <input asp-for="Address" class="form-control" />
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="City" class="form-label"></label>
+                                        <input asp-for="City" class="form-control" />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="Pincode" class="form-label"></label>
+                                        <input asp-for="Pincode" class="form-control" />
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="District" class="form-label"></label>
+                                        <input asp-for="District" class="form-control" />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="State" class="form-label"></label>
+                                        <input asp-for="State" class="form-control" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Contact" class="form-label"></label>
+                                    <input asp-for="Contact" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="DOB" class="form-label"></label>
+                                    <input asp-for="DOB" class="form-control" type="date" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Gender" class="form-label"></label>
+                                    <select asp-for="Gender" class="form-select">
+                                        <option value="">-- Select --</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="EnrollmentNumber" class="form-label"></label>
+                                    <input asp-for="EnrollmentNumber" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="TenthGrade" class="form-label"></label>
+                                    <input asp-for="TenthGrade" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="TwelfthGrade" class="form-label"></label>
+                                    <input asp-for="TwelfthGrade" class="form-control" />
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-4 mb-3">
+                                        <label asp-for="FourthSemester" class="form-label"></label>
+                                        <input asp-for="FourthSemester" class="form-control" />
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label asp-for="FifthSemester" class="form-label"></label>
+                                        <input asp-for="FifthSemester" class="form-control" />
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <label asp-for="SixthSemester" class="form-label"></label>
+                                        <input asp-for="SixthSemester" class="form-control" />
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="SeventhSemester" class="form-label"></label>
+                                        <input asp-for="SeventhSemester" class="form-control" />
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label asp-for="EighthSemester" class="form-label"></label>
+                                        <input asp-for="EighthSemester" class="form-control" />
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="OverallPercentage" class="form-label"></label>
+                                    <input asp-for="OverallPercentage" class="form-control" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="ExperienceInMonths" class="form-label"></label>
+                                    <input asp-for="ExperienceInMonths" class="form-control" type="number" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Backlog" class="form-label"></label>
+                                    <input asp-for="Backlog" class="form-control" type="number" />
+                                </div>
+
+                                <div class="mb-3">
+                                    <label asp-for="Technology" class="form-label"></label>
+                                    <input asp-for="Technology" class="form-control" />
+                                </div>
+
+
+                                <div class="d-grid mt-3">
+                                    <button type="submit" class="btn btn-success">Update Profile</button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+
+                    @if (TempData["Success"] != null)
+                    {
+                        <div class="alert alert-success mt-3 text-center" id="successMessage">
+                            @TempData["Success"]
+                        </div>
+
+                        <script>
+                            setTimeout(function () {
+                                window.location.href = '@Url.Action("Index", "Student")';
+                            }, 3000); // 3000 milliseconds = 3 seconds
+                        </script>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

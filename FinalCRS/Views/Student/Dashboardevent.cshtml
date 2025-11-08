@@ -1,0 +1,50 @@
+﻿@using System.Linq
+
+@model List<FinalCRS.Models.StudentRoundSelection>
+@{
+    ViewData["Title"] = "Student Dashboard";
+}
+
+<div class="container mt-4">
+    <h2 class="mb-3">👋 Welcome, @ViewBag.StudentName</h2> <h4 class="text-muted">Your Round Participation Summary</h4>
+    @if (!Model.Any())
+    {
+        <div class="alert alert-info mt-4">
+            No round selections have been made yet.
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered mt-4">
+            <thead class="table-dark">
+                <tr>
+                    <th>Company</th>
+                    <th>Round</th>
+                    <th>Date</th>
+                    <th>Remarks</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var s in Model)
+                {
+                    <tr>
+                        <td>@s.Round?.Company?.Name</td>
+                        <td>@s.Round?.RoundName</td>
+                        <td>@s.Round?.ScheduledDate.ToShortDateString()</td>
+                        <td>@s.Remarks</td>
+                        <td>
+                            @if (s.IsSelected)
+                            {
+                                <span class="badge bg-success">Selected ✅</span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">Rejected ❌</span>
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
